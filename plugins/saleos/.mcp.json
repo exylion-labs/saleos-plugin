@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "saleos": {
+      "type": "http",
+      "url": "https://saleos.exylion.ai/mcp"
+    }
+  }
+}

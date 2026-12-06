@@ -1,0 +1,13 @@
+{
+  "name": "saleos",
+  "owner": {
+    "name": "SaleOS"
+  },
+  "plugins": [
+    {
+      "name": "saleos",
+      "source": "./plugins/saleos",
+      "description": "SaleOS prospecting skills and the SaleOS MCP server."
+    }
+  ]
+}

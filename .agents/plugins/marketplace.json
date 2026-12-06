@@ -1,0 +1,20 @@
+{
+  "name": "saleos",
+  "interface": {
+    "displayName": "SaleOS"
+  },
+  "plugins": [
+    {
+      "name": "saleos",
+      "source": {
+        "source": "local",
+        "path": "./plugins/saleos"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
