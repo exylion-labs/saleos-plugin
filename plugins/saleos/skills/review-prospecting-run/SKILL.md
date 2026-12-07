@@ -5,7 +5,7 @@ description: Review and save feedback for one SaleOS prospecting run or all comp
 
 # Review Prospecting Performance
 
-These SaleOS skills are version 1.9.0. Before you start, call
+These SaleOS skills are version 1.9.1. Before you start, call
 `workspace_show {}`. If its `saleosSkills.currentVersion` is newer, tell the
 user once that their SaleOS skills are out of date and that
 `saleosSkills.updateCommand` updates them, then continue.
@@ -119,6 +119,9 @@ has for that browser, in this order of preference:
    built into the agent app or a cloud browser, even when it is offered first.
 2. A Chrome DevTools MCP server attached to that same Chrome, for page
    selection, navigation, snapshots, and clicking or typing in visible controls.
+   Use it whenever the extension is missing or its call fails. Codex CLI always
+   needs it: there the ChatGPT extension answers "The browser access host is
+   unavailable", so switch to the `chrome-devtools` tools instead of stopping.
 3. Computer use (control of the user's screen, mouse, and keyboard) only with
    the user's permission in this conversation, and only for visible controls
    the tools above cannot reach. It interrupts whatever the user is doing, so

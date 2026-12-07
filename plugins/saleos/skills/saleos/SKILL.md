@@ -9,7 +9,7 @@ description: >-
 
 # SaleOS
 
-These SaleOS skills are version 1.9.0. Before you start, call
+These SaleOS skills are version 1.9.1. Before you start, call
 `workspace_show {}`. If its `saleosSkills.currentVersion` is newer, tell the
 user once that their SaleOS skills are out of date and that
 `saleosSkills.updateCommand` updates them, then continue. Reuse the result for
@@ -19,6 +19,11 @@ connection problem and stop.
 Use the words the SaleOS dashboard uses: say
 "target profile" for an ICP, "lead search" for a run, and "next step" for an
 experiment. Show names to the user and carry exact slugs and IDs into tools.
+
+If a request needs the user's browser, use their own Chrome through the
+agent's Chrome extension, never a browser built into the agent app. If the
+extension is missing or its call fails, as it always does in Codex CLI, use the
+`chrome-devtools` tools connected to that same Chrome.
 
 ## Choose what to do
 
